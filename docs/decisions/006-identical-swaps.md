@@ -8,7 +8,7 @@ Record the exchange as one step even though the board looks unchanged. Confirm i
 
 ## Acceptance examples
 
-Compare two attempts from the same starting board with white pawns on a2 and b2. The [direction setting](005-swap-direction.md) applies exactly as it does to other swaps.
+In [SEQUENCE mode](008-input-comparison.md), compare two attempts from the same starting board with white pawns on a2 and b2. The [direction setting](005-swap-direction.md) applies exactly as it does to other swaps.
 
 | allowIdenticalSwap | swapDirectional | a2 → b2 compared with b2 → a2 |
 | --- | --- | --- |

@@ -15,7 +15,7 @@ Two independent choices determine the input experience.
 | Standard | Legal moves from the usual board | Free movement from the usual board |
 | Chess960 (Fischer Random) | Legal moves including Chess960 castling | Free movement from the specified Chess960 board |
 
-Disabling chess rules still requires a well-formed sequence. A different order counts as a different entry even if both sequences end on the same board. The host must be able to distinguish a free move from a chess move and reproduce the original setup when asking for the sequence again.
+Disabling chess rules still requires a well-formed sequence. In the default [SEQUENCE mode](008-input-comparison.md), a different order counts as a different entry even if both sequences end on the same board. The host must be able to distinguish a free move from a chess move and reproduce the original setup when asking for the sequence again.
 
 ## Behavior to verify
 

@@ -9,7 +9,7 @@ When [free movement with swaps](004-free-movement.md) is enabled, the host can c
 | Omitted or false | Same input. Compare the two squares as an unordered pair. |
 | True | Different inputs. Compare the source and destination in order. |
 
-The setting applies only to a swap of two occupied squares. Moves to empty squares remain directional. The order of steps in a sequence always matters. Swapping twice still records two steps even when the board returns to its starting position.
+The setting applies only to a swap of two occupied squares. Moves to empty squares remain directional. These comparisons apply to actions in [SEQUENCE mode and selected actions in HYBRID mode](008-input-comparison.md). STATE ignores swap direction when both gestures produce the same final state. Swapping twice still records two steps even when the board returns to its starting position.
 
 ## Acceptance checks
 

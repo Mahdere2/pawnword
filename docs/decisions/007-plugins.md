@@ -29,4 +29,4 @@ Other [plugin ideas](../../IDEAS.md) are candidates for discussion. Listing one 
 - Replay each example from its own initial setup and configuration. Check that the chosen theme does not change the input.
 - Register a minimal external plugin without editing the core or importing its private modules.
 
-Package names, plugin registration, the comparison of inputs outside chess and the first release scope remain open. The current prototype only demonstrates a scripted chess opening.
+[Decision 008](008-input-comparison.md) defines how plugins compare entries. Package names, plugin registration and the first release scope remain open. The current prototype only demonstrates a scripted chess opening.
