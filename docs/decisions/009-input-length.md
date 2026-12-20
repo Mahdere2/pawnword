@@ -6,7 +6,7 @@ The host configures how many actions a person can enter. The plugin defines an a
 
 | Mode | Length requirement | Completion |
 | --- | --- | --- |
-| `FIXED` | Exactly the configured number of actions | The component can complete automatically on the last accepted action. |
+| `FIXED` | Exactly the configured number of actions | Confirmation is manual by default. [Auto-submit](010-input-controls.md) can complete the entry on the last accepted action. |
 | `RANGE` | From the configured minimum through the maximum, inclusive | The user can confirm within the range. No additional action is accepted beyond the maximum. |
 | `VARIABLE` | No preset count in the core | The user explicitly confirms when finished, subject to plugin rules. |
 
