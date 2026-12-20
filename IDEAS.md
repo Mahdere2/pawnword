@@ -1,6 +1,21 @@
-# Pawnword plugin ideas
+# Pawnword ideas
 
 Chess and Go are the first two planned official plugins. See [decision 007](docs/decisions/007-plugins.md). The ideas below have no assigned release or maintainer.
+
+## Command-line interface for Linux, Windows and macOS
+
+Proposed by Aleksandar Bakalov on 2026-12-21 · Idea for review
+
+Let someone play Pawnword in a terminal without a browser. The CLI would be another way to use the same [game plugins](docs/decisions/007-plugins.md). Keep game rules, state transitions and input comparison independent of the browser DOM.
+
+Two possible stages:
+
+1. **Text prompt.** Try the existing public chess opening in Node.js. A command such as `pawnword demo chess` could prompt for one move at a time, for example `e2e4`. Show a plain text board and let the user reset or quit.
+2. **Interactive board.** Use arrow keys to navigate, Enter to select and Escape to cancel. Offer Unicode pieces with an ASCII fallback. Handle terminal resizing and restore the cursor and input mode on exit or interruption.
+
+A first contribution could compare the position after each move with the browser demo using the same game logic. Check a wrong move, reset and completion. Test in real terminals on all three operating systems before claiming support.
+
+The current demo has a public solution. For any future private input, keep the sequence out of command arguments, shell history and logs. Operating-system login integration would be a separate project.
 
 ## Boards and puzzles
 
