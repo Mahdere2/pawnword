@@ -1,0 +1,5 @@
+const fs = require('node:fs')
+const read = name => fs.readFileSync('src/' + name, 'utf8')
+const html = read('page.html').replace('/* styles */', () => read('styles.css'))
+  .replace(/\/\* (opening|pieces|app) \*\//g, (_, name) => read(name + '.js'))
+fs.writeFileSync('index.html', html)

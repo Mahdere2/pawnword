@@ -1,0 +1,69 @@
+:root{--ink:#17332e;--green:#17694f;--mint:#bce9b2;--line:#d5dcd0;--paper:#faf8ef}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 5%;max-width:1350px;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+header,footer,main,#actions,.brand,.badge,.eyebrow,#progress,button{display:flex;align-items:center}
+header,main,#actions{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:23px 0}
+.brand{font-size:21px;font-weight:750;letter-spacing:-1px}
+#logo{display:grid;place-items:center;background:var(--mint);width:40px;height:40px;border-radius:11px;margin-right:10px}
+#logo svg{width:85%}
+.badge,.eyebrow,#keys,footer{font-size:13px}
+.badge,.eyebrow{gap:9px;font-weight:600}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+main{gap:6%;padding:clamp(32px,6vh,84px) 0;min-height:calc(100svh - 165px)}
+#copy{width:44%}
+.eyebrow{letter-spacing:2.1px;text-transform:uppercase;font-size:12px;color:var(--green)}
+.eyebrow span{height:2px;width:32px;background:currentColor}
+h1{margin:19px 0;font:normal clamp(40px,5.15vw,72px)/1.02 Georgia,serif;letter-spacing:-.055em}
+em{color:var(--green)}
+#intro{max-width:390px;font-size:17px;margin:0 0 28px;color:#425b52}
+#progress{gap:8px;max-width:420px}
+.pair{border:1px solid var(--line);border-radius:9px;flex:1;display:flex;align-items:center;justify-content:space-around;padding:10px 4px;font:600 16px/1.8 monospace}
+.pair small{color:#586d62;font-weight:400}
+.pair b{min-width:3.4ch;text-align:center;border-radius:5px}
+.pair .next{background:var(--mint)}
+#notice,#actions{max-width:420px}
+#notice{min-height:68px;padding:18px 0 10px;font-weight:600;color:var(--green)}
+#notice.error{color:#9c341b}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;gap:7px;justify-content:center}
+#actions button{min-height:44px;font-weight:600;font-size:14px}
+#hint{padding:10px 19px;background:var(--ink);color:#fff;border-radius:25px}
+#hint:hover{background:var(--green)}
+#reset:hover,#undo:hover{text-decoration:underline}
+button:focus-visible{outline:3px solid #b65821;outline-offset:3px}
+button:disabled{opacity:.46;cursor:default}
+#frame{width:min(50%,67vh);margin:auto 0}
+#board{display:grid;grid-template-columns:repeat(8,1fr);background:var(--ink);border:clamp(6px,1vw,12px) solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 12px 24px #17332e14;user-select:none;touch-action:none}
+.cell{aspect-ratio:1;position:relative;background:#e5ebd8;border-radius:0;color:#325c4c;min-width:0}
+.cell.dark{background:#81a58b;color:#102f24}
+.cell svg{width:87%;pointer-events:none;filter:drop-shadow(0 2px 0 #16342c22)}
+.cell:focus-visible{outline:3px dashed #11251e;outline-offset:-5px;z-index:1}
+.cell.from,.cell.to{background:#f9d88a}
+.cell.selected{background:#ffc267;box-shadow:inset 0 0 0 3px #99441d}
+.cell.to:after{content:'';border-radius:50%;width:25%;aspect-ratio:1;background:#8c481e;position:absolute}
+.coord{position:absolute;font:bold clamp(9px,1vw,12px)/1 monospace;pointer-events:none}
+.rank{left:3px;top:3px}
+.file{bottom:2px;right:3px}
+#keys{text-align:center;color:#52685f;margin-top:13px}
+#ghost{position:fixed;pointer-events:none;transform:translate(-50%,-50%);z-index:2}
+footer{border-top:1px solid var(--line);padding:20px 0;gap:5px;color:#4a6158;display:block}
+@media(max-width:850px){
+  body{max-width:580px;padding:0 4%}
+  header{padding:12px 0}
+  #logo{height:32px;width:32px}
+  .brand{font-size:18px}
+  main{display:block;padding:20px 0;min-height:0}
+  #copy,#frame,#intro,#actions,#notice,#progress{width:100%;max-width:none}
+  #frame{margin-top:14px}
+  h1{font-size:clamp(27px,7.4vw,40px);margin:6px 0}
+  h1 br{display:none}
+  h1 br:after{content:' '}
+  #intro{font-size:14px;margin-bottom:12px}
+  #notice{padding:8px 0;min-height:38px;font-size:14px}
+  #actions button{font-size:13px;min-height:39px}
+  #hint{padding:8px 12px}
+  .pair{padding:5px 3px;font-size:14px}
+  #keys{font-size:11px}
+  footer{padding:12px 0}
+}
+[hidden]{display:none!important}
