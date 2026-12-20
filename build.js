@@ -1,5 +1,7 @@
 const fs = require('node:fs')
 const read = name => fs.readFileSync('src/' + name, 'utf8')
+const license = fs.readFileSync('LICENSE', 'utf8').trimEnd()
 const html = read('page.html').replace('/* styles */', () => read('styles.css'))
+  .replace('<!doctype html>', () => `<!doctype html>\n<!--\n${license}\n-->`)
   .replace(/\/\* (opening|pieces|app) \*\//g, (_, name) => read(name + '.js'))
 fs.writeFileSync('index.html', html)

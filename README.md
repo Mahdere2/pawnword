@@ -30,3 +30,9 @@ Drag a piece or choose its start and end squares. With the keyboard, Tab into th
 This prototype plays one scripted line. It has no chess engine, server, user accounts, analytics or persistent state. The SVG pieces are drawn in the source. The demo ends at a welcome message.
 
 See [Contributing](CONTRIBUTING.md) for checks and review criteria. Report sensitive issues as described in [Security](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) · Copyright (c) 2026 Aleksandar Bakalov.
+
+The standalone HTML includes the license in a comment. Keep it when redistributing the file.
