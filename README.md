@@ -37,7 +37,12 @@ See [Contributing](CONTRIBUTING.md) for checks and review criteria. Report sensi
 
 Pawnword will let an application install just the input games it wants. Chess comes first, with [Chess960 and optional move validation](docs/decisions/003-input.md). Go comes next to test whether the same core can handle placing a stone as easily as moving a piece.
 
-The current demo runs on its own. The plugin interface and installable packages are still in design. See [the architecture decision](docs/decisions/007-plugins.md) and [ideas for future plugins](IDEAS.md).
+The first release is planned to include a Web Component and a text CLI for Linux, Windows and macOS. An interactive terminal board will follow. The current checkout contains the browser prototype only.
+
+- [Game plugins and the shared core](docs/decisions/007-plugins.md)
+- [Visual privacy options](docs/decisions/011-visual-privacy.md)
+- [Web and terminal release plan](docs/decisions/012-interfaces.md)
+- [Ideas for future plugins](IDEAS.md)
 
 ## License
 

@@ -4,7 +4,7 @@ Accepted 2026-12-21 · Implementation pending
 
 When [free movement and swaps](004-free-movement.md) are enabled, the host may allow two pieces of the same type and color on different squares to exchange places. The proposed setting `allowIdenticalSwap` defaults to `true`. It cannot enable swaps by itself.
 
-Record the exchange as one step even though the board looks unchanged. Confirm it with a brief animation of both pieces. When the setting is false, attempting this exchange records no step. Other permitted swaps remain available.
+Record the exchange as one step even though the board looks unchanged. Confirm it with a brief animation of both pieces when [animations](011-visual-privacy.md) are enabled and supported. Otherwise use a nonanimated acknowledgement. When the setting is false, attempting this exchange records no step. Other permitted swaps remain available.
 
 ## Acceptance examples
 
