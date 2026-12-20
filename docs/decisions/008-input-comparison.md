@@ -10,7 +10,7 @@ Each [plugin](007-plugins.md) declares which comparison modes it supports and wh
 | `STATE` | The final game state as defined by the plugin. Different paths to that state are equivalent. |
 | `HYBRID` | Every configured intermediate state and the selected parts of the action sequence. |
 
-The plugin still determines whether each entry is valid and complete. A theme or choice of input device does not change the comparison. The exact representation of game state and the configuration format for hybrid comparisons remain design work.
+Before comparison, both entries must satisfy the plugin rules and the [configured action count](009-input-length.md). A theme or choice of input device does not change the comparison. The exact representation of game state and the configuration format for hybrid comparisons remain design work.
 
 ## Example for acceptance tests
 
