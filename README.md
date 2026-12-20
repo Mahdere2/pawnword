@@ -31,8 +31,6 @@ Drag a piece or choose its start and end squares. With the keyboard, Tab into th
 
 This prototype plays one scripted line. It has no chess engine, server, user accounts, analytics or persistent state. The SVG pieces are drawn in the source. The demo ends at a welcome message.
 
-See [Contributing](CONTRIBUTING.md) for checks and review criteria. Report sensitive issues as described in [Security](SECURITY.md).
-
 ## Planned library
 
 Pawnword will let an application install just the input games it wants. Chess comes first, with [Chess960 and optional move validation](docs/decisions/003-input.md). Go comes next to test whether the same core can handle placing a stone as easily as moving a piece.
@@ -44,6 +42,13 @@ The first release is planned to include a Web Component and a text CLI for Linux
 - [Web and terminal release plan](docs/decisions/012-interfaces.md)
 - [Monorepo and package plan](docs/decisions/013-packages.md)
 - [Ideas for future plugins](IDEAS.md)
+
+## Contributing and project decisions
+
+- Start with the [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md) to see what is planned and what works today.
+- Read [Contributing](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a change.
+- See [Governance](GOVERNANCE.md) and [Maintainers](MAINTAINERS.md) for responsibilities and how to propose a major change.
+- Follow [Security](SECURITY.md) for sensitive reports.
 
 ## License
 

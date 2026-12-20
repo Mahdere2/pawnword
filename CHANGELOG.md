@@ -1,0 +1,14 @@
+# Changelog
+
+## Unreleased
+
+### Prototype
+
+- Added an offline chess demo for the Giuoco Piano. Play both sides with pointer or keyboard controls, request hints, reset the board and replay the opening.
+- Added tests for the scripted line and simulated input events.
+- Included the MIT license notice in the generated HTML.
+
+### Project documentation
+
+- Recorded the planned plugin architecture, input behavior, Web and terminal interfaces, and package structure.
+- Added [governance](GOVERNANCE.md), a [maintainer list](MAINTAINERS.md), a [code of conduct](CODE_OF_CONDUCT.md), an RFC template and a [roadmap](ROADMAP.md).
