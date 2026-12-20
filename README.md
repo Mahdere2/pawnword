@@ -1,6 +1,8 @@
 # Pawnword ♞
 
-**Your password is your opening.**
+**Why type your password when you can play it?**
+
+## Try the chess prototype
 
 Play both sides of the Giuoco Piano to reveal a welcome message. A visitor who has never played chess can choose **Forgot your opening?** and follow the highlighted squares.
 
@@ -31,7 +33,11 @@ This prototype plays one scripted line. It has no chess engine, server, user acc
 
 See [Contributing](CONTRIBUTING.md) for checks and review criteria. Report sensitive issues as described in [Security](SECURITY.md).
 
-See [the component design](docs/decisions/003-input.md) for planned support for Chess960 and optional move validation.
+## Planned library
+
+Pawnword will let an application install just the input games it wants. Chess comes first, with [Chess960 and optional move validation](docs/decisions/003-input.md). Go comes next to test whether the same core can handle placing a stone as easily as moving a piece.
+
+The current demo runs on its own. The plugin interface and installable packages are still in design. See [the architecture decision](docs/decisions/007-plugins.md) and [ideas for future plugins](IDEAS.md).
 
 ## License
 
