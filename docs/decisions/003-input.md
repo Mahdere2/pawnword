@@ -25,10 +25,6 @@ Disabling chess rules still requires a well-formed sequence. A different order c
 - Reopening the same entry restores its starting arrangement and input mode. No fresh random draw on replay. Treat a visible setup as public information.
 - Input by keyboard and pointer produces the same ordered sequence.
 
-## Proposal for decision 004 — Free movement
+## Related decision
 
-Allow either color on every step. Move any piece to any empty square, ignoring its normal movement, intervening pieces and check. Do not capture, promote or apply any special chess effect. Selecting an occupied destination can change the selection without recording a step.
-
-This keeps 32 pieces and 32 empty squares throughout. Each step has 1,024 possible source and destination pairs. For k individual moves there are 1,024^k possible ordered sequences from a given starting board, including returns to earlier positions. This counts possibilities and makes no assumption about how people choose them.
-
-Open for discussion before implementation: should occupied destinations also allow a swap? The answer changes both the interaction and the count.
+[004 — Free movement and optional swaps](004-free-movement.md) defines what happens when chess rules are disabled.
