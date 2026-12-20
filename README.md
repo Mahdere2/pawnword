@@ -31,6 +31,8 @@ This prototype plays one scripted line. It has no chess engine, server, user acc
 
 See [Contributing](CONTRIBUTING.md) for checks and review criteria. Report sensitive issues as described in [Security](SECURITY.md).
 
+See [the component design](docs/decisions/003-input.md) for planned support for Chess960 and optional move validation.
+
 ## License
 
 [MIT](LICENSE) · Copyright (c) 2026 Aleksandar Bakalov.
