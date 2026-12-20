@@ -21,8 +21,8 @@ Accepted product direction · 2026-12-21 · Implementation pending
 | g1 → f1 | No move | Exchange the white knight and bishop |
 | g1 → g1 | No move | No move |
 
-## Next decision — Does the direction of a swap matter?
+## Swap direction
 
-Dragging g1 to f1 and dragging f1 to g1 produce the same board. The two gestures can be recorded as distinct ordered pairs or as one unordered pair. Decide before defining the input format. Swapping two visually identical pieces also needs feedback because the board looks unchanged.
+[Decision 005](005-swap-direction.md) makes direction optional. By default, swapping the same two pieces in either direction counts as the same input.
 
 With swaps off, each step has 32 × 32 = 1,024 choices. If every pair of distinct occupied squares is eligible, directional swaps add 32 × 31 = 992 choices. Ignoring direction adds 496 instead. These counts describe possible inputs per step, not distinct resulting positions.
