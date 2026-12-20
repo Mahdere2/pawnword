@@ -12,6 +12,8 @@ A visitor should be able to play Pawnword from a browser or from a terminal on L
 | Following version | Interactive terminal user interface (TUI) with a navigable board. |
 | Future option | Standalone executables for users without Node.js. No release date assigned. |
 
+The [package plan](013-packages.md) separates the Web Component, text CLI and TUI. Each interface can ship on its own schedule within this release order.
+
 ## Design boundary
 
 The core and game logic can run without a browser DOM or terminal. A plugin defines its rules, actions and state. Interface-specific code draws the board and converts clicks, keystrokes or text into those same actions. Keep [visual privacy settings](011-visual-privacy.md) separate from game rules and input comparison.

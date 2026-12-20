@@ -42,6 +42,7 @@ The first release is planned to include a Web Component and a text CLI for Linux
 - [Game plugins and the shared core](docs/decisions/007-plugins.md)
 - [Visual privacy options](docs/decisions/011-visual-privacy.md)
 - [Web and terminal release plan](docs/decisions/012-interfaces.md)
+- [Monorepo and package plan](docs/decisions/013-packages.md)
 - [Ideas for future plugins](IDEAS.md)
 
 ## License
