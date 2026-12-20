@@ -18,4 +18,4 @@ The setting applies only to a swap of two occupied squares. Moves to empty squar
 - Preserve the chosen setting for repeat entry. Changing the host default must not reinterpret an existing sequence.
 - This setting alone cannot enable swaps or bypass chess legality checks.
 
-Whether visually identical pieces can be swapped is a separate open question.
+[Decision 006](006-identical-swaps.md) applies the same direction setting to swaps of identical pieces.
