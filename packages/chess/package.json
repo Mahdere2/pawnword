@@ -1,0 +1,37 @@
+{
+  "name": "@pawnword/chess",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yu7tux/pawnword.git",
+    "directory": "packages/chess"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES"
+  ],
+  "engines": {
+    "node": "22.x || 24.x"
+  },
+  "description": "Standard chess sessions for Pawnword",
+  "dependencies": {
+    "@pawnword/core": "workspace:*",
+    "chess.js": "1.4.0"
+  }
+}
