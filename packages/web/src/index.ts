@@ -158,6 +158,7 @@ export function registerPawnword() {
         phase === 'welcome' ? 'Six moves, two bishops in play. Ready to make your own?' :
         phase === 'match' ? 'You played every move in the same order.' :
         phase === 'mismatch' ? 'The moves or their order changed. Give it another go.' :
+        game.mode === 'guided' && hint?.move === 'g1f3' ? 'Follow the gold squares. N means knight. K is reserved for king.' :
         hint ? 'Follow the gold squares. Select the piece, then its destination.' :
         phase === 'repeat' ? 'Repeat the same moves in order, then confirm.' :
         'Play both colors. Each turn counts as one move. Confirm when you reach ' + length + '.'
@@ -166,8 +167,7 @@ export function registerPawnword() {
       const turn = game?.canConfirm ? 'Ready to confirm.' : position.blocked ?
         'No legal moves. Undo or reset.' : position.turn + ' to move.' + (position.check ? ' Check!' : '')
       status.textContent = done ? results[phase] : `${count} / ${length} · ${turn} ${message}` +
-        (hint ? ` ${hint.move.slice(0,2)} → ${hint.move.slice(2)} (${hint.notation})` : '') +
-        (game?.mode === 'guided' && hint?.move === 'g1f3' ? ' · N means knight. K is reserved for king.' : '')
+        (hint ? ` ${hint.move.slice(0,2)} → ${hint.move.slice(2)} (${hint.notation})` : '')
       this.#get('#keys').textContent = game && !done ? 'Arrow keys to move · Enter to select · Esc to cancel' : 'White plays from the bottom'
       this.#board.render(position, {selected:this.#selected, cursor:this.#cursor,
         disabled:!editing || !!game?.canConfirm, hint:hint?.move})
