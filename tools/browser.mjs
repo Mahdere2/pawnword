@@ -84,6 +84,9 @@ try {
       if (!done && !game.canConfirm) assert.ok(view.status.includes(game.position.turn+' to move'))
       if (!done) assert.doesNotMatch(view.status,/match|different|wrong/i)
       if (step === 'e2e5') assert.match(view.status,/Illegal/)
+      if (mode === 'guided' && game.hint?.move === 'g1f3') {
+        assert.match(view.status,/g1 → f3 \(Nf3\) · N means knight\. K is reserved for king\./)
+      } else assert.doesNotMatch(view.status,/N means knight/)
     }
     assert.equal(game.phase,result)
     console.log(name, result)
