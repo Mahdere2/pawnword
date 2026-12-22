@@ -166,7 +166,8 @@ export function registerPawnword() {
       const turn = game?.canConfirm ? 'Ready to confirm.' : position.blocked ?
         'No legal moves. Undo or reset.' : position.turn + ' to move.' + (position.check ? ' Check!' : '')
       status.textContent = done ? results[phase] : `${count} / ${length} · ${turn} ${message}` +
-        (hint ? ` ${hint.move.slice(0,2)} → ${hint.move.slice(2)} (${hint.notation})` : '')
+        (hint ? ` ${hint.move.slice(0,2)} → ${hint.move.slice(2)} (${hint.notation})` : '') +
+        (game?.mode === 'guided' && hint?.move === 'g1f3' ? ' · N means knight. K is reserved for king.' : '')
       this.#get('#keys').textContent = game && !done ? 'Arrow keys to move · Enter to select · Esc to cancel' : 'White plays from the bottom'
       this.#board.render(position, {selected:this.#selected, cursor:this.#cursor,
         disabled:!editing || !!game?.canConfirm, hint:hint?.move})
